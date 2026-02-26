@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Light theme — white base, deep navy + cyan */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 32% 95%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 214 32% 95%;
+    --muted-foreground: 215 25% 40%;
+    --accent: 188 85% 38%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 88%;
+    --input: 214 32% 88%;
+    --ring: 221 83% 33%;
+    --radius: 0.625rem;
+    /* Sidebar — always dark navy regardless of light/dark theme */
+    --sidebar-background: 222 47% 10%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 222 47% 10%;
+    --sidebar-accent: 222 47% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 222 47% 17%;
+    --sidebar-ring: 0 0% 100%;
+    --xp-bar: 188 85% 38%;
+    --level-badge: 221 83% 33%;
+    --pro-badge: 38 92% 50%;
+    --chart-1: 221 83% 43%;
+    --chart-2: 188 85% 38%;
+    --chart-3: 142 71% 40%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 326 78% 55%;
+  }
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 95%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 95%;
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 95%;
+    --primary: 221 83% 60%;
+    --primary-foreground: 222 47% 8%;
+    --secondary: 222 47% 16%;
+    --secondary-foreground: 210 40% 95%;
+    --muted: 222 47% 16%;
+    --muted-foreground: 215 20% 60%;
+    --accent: 188 85% 45%;
+    --accent-foreground: 222 47% 8%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 222 47% 18%;
+    --input: 222 47% 18%;
+    --ring: 221 83% 60%;
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 47% 12%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 222 47% 13%;
+    --sidebar-ring: 0 0% 100%;
+    --xp-bar: 188 85% 45%;
+    --level-badge: 221 83% 60%;
+    --pro-badge: 38 92% 50%;
+    --chart-1: 221 83% 60%;
+    --chart-2: 188 85% 45%;
+    --chart-3: 142 71% 50%;
+    --chart-4: 38 92% 55%;
+    --chart-5: 326 78% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
