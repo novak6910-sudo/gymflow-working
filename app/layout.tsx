@@ -4,6 +4,7 @@ import { Inter } from "next/font/google"
 import { ThemeProvider } from "@/components/theme-provider"
 import { XPProvider } from "@/lib/context/xp-context"
 import { Toaster } from "sonner"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import type React from "react"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Toaster richColors position="bottom-right" />
           </XPProvider>
         </ThemeProvider>
+        <SpeedInsights />
       </body>
     </html>
   )
